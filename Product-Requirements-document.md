@@ -1,9 +1,6 @@
 # Product Requirements Document (PRD)
 
 ## Project: AI-Powered PDF Summarizer MVP  
-**Date:** June 19, 2025  
-**Owner:** [Your Name or Team]
-
 ---
 
 ## 1. Overview
