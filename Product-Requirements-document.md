@@ -40,20 +40,24 @@ Build a web application where users can:
 
 ---
 
-#### AI Summarization
+## AI Summarization
 
+### MVP Scope
 **Functionality:**
-- Generate AI summaries.
-- Users can choose summary length:
-  - **Short** (~1 paragraph)
-  - **Medium** (~3 paragraphs)
-  - **Long** (~1 page)
+* Generate AI summaries with fixed length (~3 paragraphs)
+* Consistent summary format for all users
+* Simple, streamlined user experience
 
 **Requirements:**
-- API integration with selected LLM provider
-- Prompt tuning for summary length
-- Text output formatting
-- Store generated summaries for download
+* API integration with selected LLM provider
+* Single optimized prompt for medium-length summaries
+* Text output formatting
+* Store generated summaries for download
+
+### Post-MVP Features (Future)
+* Multiple summary length options (Short, Medium, Long)
+* Custom summary styles or formats
+* Summary customization preferences
 
 ---
 
