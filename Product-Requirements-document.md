@@ -16,20 +16,32 @@ Build a web application where users can:
 
 ### Core Features
 
-#### PDF Upload & Storage
+## PDF Upload & Storage
 
+### MVP Scope
 **Functionality:**
-- Users can upload PDF files (up to 10MB).
-- PDFs are validated for type and size.
-- PDFs are stored securely.
+* Users can upload PDF files (up to 5MB, max 30 pages)
+* Basic PDF validation for type and size
+* PDFs stored securely per user
+
+**MVP Requirements:**
+* File type: `.pdf` only
+* Max file size: 5MB
+* Max pages: 30 pages
+* Simple validation (extension + size check only)
 
 **Requirements:**
-- File type: `.pdf` only
-- Max file size: 10MB
+* Secure file storage
+* User-isolated file access
+
+### Post-MVP Features (Future)
+* Larger file size limits (up to 10MB+)
+* Advanced PDF validation
+* Support for password-protected PDFs
 
 ---
 
-#### Text Extraction
+## Text Extraction
 
 **Functionality:**
 - Extract text from uploaded PDFs (text-based only).
@@ -61,15 +73,31 @@ Build a web application where users can:
 
 ---
 
-#### Simple Web Interface
+## Simple Web Interface
 
+### MVP Scope
 **Functionality:**
-- **Upload Page:** Upload PDF + select summary length
-- **Summary Display Page:** View + download summary
+* Single-page application with streamlined workflow
+* Upload area at top of page
+* Summary displays below on same page after processing
+* Download button appears with generated summary
+
+**MVP User Flow:**
+1. User sees PDF upload area
+2. User selects and uploads PDF (with progress indicator)
+3. Summary generates and appears below upload area
+4. Download option becomes available with summary
 
 **Requirements:**
-- Responsive and user-friendly design
-- Basic error handling and status messages
+* Responsive design for desktop and mobile
+* Progress indicators for upload and processing
+* Basic error handling with inline messages
+* No page navigation or routing needed
+
+### Post-MVP Features (Future)
+* Multi-page interface with dedicated summary pages
+* User dashboard with file history
+* Advanced UI components and animations
 
 ---
 
@@ -103,14 +131,28 @@ Build a web application where users can:
 
 ## Non-Functional Requirements
 
-- **Performance:** Summarization response time < 10 seconds
-- **Security:**  
-  - Use HTTPS  
-  - Secure storage  
-  - Auth-required endpoints
-- **Scalability:** Designed to support 100+ users initially
-- **Availability:** 99% uptime expected
+### MVP Scope
+* **Performance:** 
+  * Summarization response time < 30 seconds
+  * File upload time < 5 seconds (for 5MB files)
+  * One request processed at a time per user
+* **Security:**
+  * Use HTTPS
+  * Secure file storage
+  * Authentication-required endpoints
+* **Scalability:** Support 50+ concurrent users initially
+* **Availability:** 95% uptime target
 
+### Success Criteria for MVP
+* Users can successfully upload and get summaries
+* Response times meet user expectations
+* No critical security vulnerabilities
+
+### Post-MVP Improvements (Future)
+* Optimize to < 10 seconds summarization
+* 99% uptime with robust infrastructure
+* Concurrent request processing
+* Advanced performance monitoring
 ---
 ## Data Management & Retention
   - User uploaded PDFs will be automatically deleted after 30 days
