@@ -69,15 +69,31 @@ Build a web application where users can:
 
 ---
 
-#### Basic Authentication
+## Basic Authentication
 
+### MVP Scope
 **Functionality:**
-- User sign-up, login, logout
-- Secure file and summary access per user
+* Simple email + password registration and login
+* User logout functionality
+* Isolate user data (each user sees only their own files/summaries)
+
+**MVP Requirements:**
+* Email + password only (minimum 8 characters)
+* No email verification required
+* No password reset functionality 
+* No user profile management
+* Basic session management (24-hour timeout)
 
 **Requirements:**
-- Password hashing, input validation
-- Auth tokens or sessions
+* Password hashing and input validation
+* Session-based authentication
+* Auth-required endpoints for file access
+
+### Post-MVP Features (Future)
+* Email verification
+* Password reset functionality
+* Social media logins
+* User profile management
 
 ---
 
