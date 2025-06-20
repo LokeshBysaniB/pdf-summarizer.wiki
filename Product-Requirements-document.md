@@ -187,7 +187,6 @@ Build a web application where users can:
 
 ### Success Criteria
 **Usage Metrics:**
-* 50+ unique users try the product in first month
 * 70%+ completion rate (successful PDF → summary workflow)
 * <5% technical error rate for PDF processing
 
@@ -201,17 +200,3 @@ Build a web application where users can:
 * Track completion rate and manual user reactions
 * No in-app feedback buttons or analytics tracking included
 
-### Key Questions to Validate
-* Do users find the AI summaries useful and accurate?
-* What's the main drop-off point in the user workflow?
-* Do users complete the entire process or abandon midway?
-
-### Success Decision Criteria
-* If 60%+ of users report summaries as helpful via manual feedback → continue to v2
-* If completion rate >70% → core workflow is solid
-* If a subset of users return manually or report interest → product has retention potential
-
-### Data Collection (Simple)
-* Basic server-side logs for completion tracking
-* No persistent analytics platform integration in MVP
-* Manual collection of user feedback post-use
