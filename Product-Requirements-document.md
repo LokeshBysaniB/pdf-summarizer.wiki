@@ -9,7 +9,7 @@ Build a web application where users can:
 - Get an AI-generated summary  
 - View and download the summary  
 - Secure access via user authentication  
-
+![image](https://github.com/user-attachments/assets/4e94efa3-47d5-45a2-b52a-e844ffa06aa2)
 ---
 
 ### Core Features
