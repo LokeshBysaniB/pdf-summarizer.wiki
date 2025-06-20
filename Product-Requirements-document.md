@@ -86,13 +86,19 @@ Build a web application where users can:
 1. User sees PDF upload area
 2. User selects and uploads PDF (with progress indicator)
 3. Summary generates and appears below upload area
-4. Download option becomes available with summary
+4. **Feedback buttons appear: "Was this summary helpful?" (Yes/No)**
+5. **Optional comment box shows if user clicks "No" or wants to add suggestions**
+6. Download option becomes available with generated summary
 
 **Requirements:**
 * Responsive design for desktop and mobile
 * Progress indicators for upload and processing
 * Basic error handling with inline messages
 * No page navigation or routing needed
+* Feedback collection interface after summary generation
+* Simple "Was this helpful?" Yes/No buttons below each summary
+* Optional comment text box for user suggestions
+* Basic user analytics tracking for return visits
 
 ### Post-MVP Features (Future)
 * Multi-page interface with dedicated summary pages
@@ -160,6 +166,8 @@ Build a web application where users can:
   - User uploaded PDFs will be automatically deleted after 30 days
   - Generated summaries will be retained for 90 days or until user deletion
   - All user data must be permanently deleted within 7 days of account deletion
+  - User feedback responses stored for product improvement analysis
+  - Anonymous usage analytics (login frequency, feature usage) retained for 1 year
 ---
 ## Error Handling & User Experience
 
