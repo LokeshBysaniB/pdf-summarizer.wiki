@@ -97,6 +97,33 @@ Build a web application where users can:
   - Generated summaries will be retained for 90 days or until user deletion
   - All user data must be permanently deleted within 7 days of account deletion
 ---
+## Error Handling & User Experience
+
+### Upload Errors
+- **File too large (>10MB):** Display clear message "File size exceeds 10MB limit. Please select a smaller PDF file."
+- **Wrong file type:** Show "Only PDF files are supported. Please select a .pdf file."
+- **Upload failure:** Display retry option with "Upload failed. Please try again." message
+
+### Processing Errors
+- **PDF text extraction fails:** Show "Unable to extract text from this PDF. Please ensure it's a text-based PDF document."
+- **Empty/unreadable PDF:** Provide guidance "This PDF appears to be empty or unreadable. Please try a different PDF file."
+- **AI summarization fails:** Show retry option with "Summary generation failed. Please try again." button
+
+### User Feedback During Processing
+- Show progress indicator during file upload
+- Display "Generating summary..." message with estimated time remaining
+- Provide status updates for processes taking longer than expected
+
+### Authentication Errors
+- **Invalid login:** Clear error message "Invalid email or password. Please try again."
+- **Session expired:** Redirect to login with explanation "Your session has expired. Please log in again."
+
+### General Requirements
+- All error messages must be user-friendly with no technical jargon
+- Users should always have a clear next action available
+- Critical errors should include contact/support information
+- Provide helpful suggestions when possible (e.g., "Try a different PDF file")
+---
 ## Assumptions
 
 - All PDFs are in English and text-based.
