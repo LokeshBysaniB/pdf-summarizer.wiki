@@ -1,5 +1,3 @@
-# Product Requirements Document (PRD)
-
 ## Project: AI-Powered PDF Summarizer MVP  
 ---
 
