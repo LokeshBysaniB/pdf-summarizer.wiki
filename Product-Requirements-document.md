@@ -108,6 +108,7 @@ Build a web application where users can:
 * Simple email + password registration and login
 * User logout functionality
 * Isolate user data (each user sees only their own files/summaries)
+* Track user usage for cost management and limits
 
 **MVP Requirements:**
 * Email + password only (minimum 8 characters)
@@ -142,6 +143,7 @@ Build a web application where users can:
   * Authentication-required endpoints
 * **Scalability:** Support 50+ concurrent users initially
 * **Availability:** 95% uptime target
+* **Cost Management:** API usage monitoring and user limits to maintain sustainable costs
 
 ### Success Criteria for MVP
 * Users can successfully upload and get summaries
@@ -162,7 +164,7 @@ Build a web application where users can:
 ## Error Handling & User Experience
 
 ### Upload Errors
-- **File too large (>10MB):** Display clear message "File size exceeds 10MB limit. Please select a smaller PDF file."
+- **File too large (>5MB):** Display clear message "File size exceeds 5MB limit. Please select a smaller PDF file."
 - **Wrong file type:** Show "Only PDF files are supported. Please select a .pdf file."
 - **Upload failure:** Display retry option with "Upload failed. Please try again." message
 
@@ -180,6 +182,9 @@ Build a web application where users can:
 - **Invalid login:** Clear error message "Invalid email or password. Please try again."
 - **Session expired:** Redirect to login with explanation "Your session has expired. Please log in again."
 
+### Usage Limit Errors
+- **Daily/monthly limit reached:** "You've reached your summary limit for today. Please try again tomorrow or contact support for higher limits."
+
 ### General Requirements
 - All error messages must be user-friendly with no technical jargon
 - Users should always have a clear next action available
@@ -188,6 +193,43 @@ Build a web application where users can:
 ---
 ## Assumptions
 
-- All PDFs are in English and text-based.
+- All PDFs are in English language only and text-based.
 - MVP supports only basic UI without mobile-first optimizations.
 - No multi-user collaboration or team features.
+- Users will have reasonable usage patterns (not excessive daily uploads)
+- API costs will remain within projected ranges during MVP testing
+
+
+## MVP Success Metrics & Validation
+
+### Success Criteria
+**Usage Metrics:**
+* 50+ unique users try the product in first month
+* 70%+ completion rate (successful PDF → summary workflow)
+* <5% technical error rate for PDF processing
+
+### Cost Management (MVP)
+* Monitor API usage costs - target <$200/month for first 100 users
+* Set daily/monthly usage limits per user to control costs
+* Track average cost per summary for pricing decisions
+
+**User Validation:**
+* Simple feedback collection: "Was this summary helpful?" (Yes/No)
+* Optional comment box for improvement suggestions
+* Track user return rate (do they use it again?)
+
+### Key Questions to Validate
+* Do users find the AI summaries useful and accurate?
+* What's the main drop-off point in the user workflow?
+* Do users complete the entire process or abandon midway?
+* What feedback do users provide for improvements?
+
+### Success Decision Criteria
+* If 60%+ of users rate summaries as "helpful" → continue to v2
+* If completion rate >70% → core workflow is solid
+* If users return within 7 days → product has retention potential
+
+### Data Collection (Simple)
+* Basic analytics on user flow completion
+* Feedback buttons on summary results
+* Simple error tracking and logging
