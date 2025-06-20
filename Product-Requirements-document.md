@@ -92,7 +92,11 @@ Build a web application where users can:
 - **Availability:** 99% uptime expected
 
 ---
-
+## Data Management & Retention
+  - User uploaded PDFs will be automatically deleted after 30 days
+  - Generated summaries will be retained for 90 days or until user deletion
+  - All user data must be permanently deleted within 7 days of account deletion
+---
 ## Assumptions
 
 - All PDFs are in English and text-based.
